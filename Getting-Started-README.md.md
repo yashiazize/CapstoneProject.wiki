@@ -113,7 +113,7 @@ Later, when you have build out your app to have your schema and seed data, you w
 
 Note you should set up the
 
-## `front-end` Set Up
+### `front-end` Set Up
 **/front-end**
 
 * cd front-end
