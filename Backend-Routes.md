@@ -7,3 +7,5 @@
 | GET         | Chefs       | SHOW       |  /chefs/:id| 
 | DELETE      | Chefs       | DESTROY    |  /chefs/:id|
 | PUT         | Chefs       | UPDATE     |  /chefs/:id|
+| POST        | Ratings     | CREATE     |  /ratings/:chef_id|
+| GET         | Ratings     | INDEX      |  /ratings  |
