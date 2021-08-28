@@ -1,9 +1,9 @@
 # Team Members
 
 ```
-Marsha --- TBD
-Miguel G. --- TBD
-Daliz --- TBD
-Miguel C --- TBD
-Yashiry --- TBD
+Marsha --- SCRUM Master / Demo
+Miguel G. --- Demo Lead 
+Daliz --- Design Lead / Demo 
+Miguel C --- Technical 
+Yashiry --- Design Lead / Technical 
 ```
