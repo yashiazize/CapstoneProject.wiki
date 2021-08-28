@@ -1,1 +1,9 @@
-TBD
+| HTTP Method | Controller  | Action     | URL        |
+| ----------- | ----------- | -----------|----------- |
+| POST        | Users       | CREATE     |  /users    |
+| GET         | Users       | SHOW       |  /users    |
+| POST        | Chefs       | CREATE     |  /chefs    |
+| GET         | Chefs       | INDEX      |  /chefs    |
+| GET         | Chefs       | SHOW       |  /chefs/:id| 
+| DELETE      | Chefs       | DESTROY    |  /chefs/:id|
+| PUT         | Chefs       | UPDATE     |  /chefs/:id|
