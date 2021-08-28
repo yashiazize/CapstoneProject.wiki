@@ -1,1 +1,3 @@
 # ChefFinder App
+
+The ChefApp brings the ultimate dining experience to your home. We  organize bookings between culinary professionals and clients for any personal event. The app will offer a wide array of features that will make the connection from chef to user seamless. This will remove the hassle of creating daily meals, going to restaurant during a covid era, and experiencing your own culinary journey at home. 
