@@ -16,7 +16,7 @@
 * Image uploading (6 days)
 * Database schema (1 day)
 * Backend logic (2 days)
-* Favorites (5 days)
+* Ratings (5 days)
 * Database schema (1 day)
 * Backend logic (2 days)
 * Adding favoriting functionality to chef show page (1 day)
