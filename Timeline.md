@@ -1,4 +1,6 @@
-1. User (5 days)
+1. User authentication complete with signup and login (5 days)
+* Signup Form (1 day)
+* Login Form (1 day)
 * Database schema and seed (1 day)
 * Routes and backend logic (3 days)
 
