@@ -8,13 +8,18 @@
    * Price
 3. Chefs and client will be able to communicate with each other using a in house messaging system
 4. Users will be able to rate the chefs with a star rating system after the event
-5. User can leave a review on the chefs page
-6. User will be able to save chefs to favorites
-7. User to sort chefs by price, cuisine
-8. User searches by zip code then ...
-9. User fills out a form and sends request to chef:
+5. User to sort chefs by price, cuisine
+6. User searches by zip code then ...
+7. User fills out a form and sends request to chef:
    * Date and time of event
    * Type of event
    * How many people
    * Cuisine -- may be too restrictive 
    * Dietary restrictions
+
+
+## Stretch features
+***
+* User will be able to save chefs to favorites 
+*  Chefs and client will be able to communicate with each other using a in house messaging system
+***
