@@ -1,11 +1,11 @@
 ### users
 | Column Name | Datatype    | Constraints |
 | ----------- | ----------- | ----------- |
-| user_id     | SERIAL PRIMARY KEY|       | 
+| id          | SERIAL PRIMARY KEY|       | 
 | email       | VARCHAR(100)| unique      |
 | pw_hash     | TEXT        | not null    |
 | name        | VARCHAR(100)| not null    | 
-| is_chef     | BOOLEAN     |             | 
+| is_chef     | BOOLEAN     | NOT NULL DEFAULT FALSE| 
 | cuisine     | TEXT        | not null    |
 | zip_code    | VARCHAR(5)  | not null    |
 | chef_img_url| INT         | not null    |
@@ -14,8 +14,8 @@
 | Column Name | Datatype    | Constraints |
 | ----------- | ----------- | ----------- |
 | booking_id  | SERIAL PRIMARY KEY| not null|
-| chef_id     | INT         | not null    |
-| user_id     | INT         | not null    | 
+| chef_id     | INT REFERENCES users (id)| not null    |
+| user_id     | INT REFERENCES users (id)| not null    | 
 | status      | TEXT        | not null    | 
 | cuisine     | TEXT        | not null    |
 | event_date  | DATE        | not null    |   
