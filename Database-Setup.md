@@ -1,23 +1,30 @@
 ### users
 | Column Name | Datatype    | Constraints |
 | ----------- | ----------- | ----------- |
+| user_id     | SERIAL PRIMARY KEY|       | 
 | email       | VARCHAR(100)| unique      |
 | pw_hash     | TEXT        | not null    |
 | name        | VARCHAR(100)| not null    | 
+| is_chef     | BOOLEAN     |             | 
+| cuisine     | TEXT        | not null    |
+| zip_code    | VARCHAR(5)  | not null    |
+| chef_img_url| INT         | not null    |
 
-### chefs 
+### bookings
 | Column Name | Datatype    | Constraints |
 | ----------- | ----------- | ----------- |
-| email       | VARCHAR(100)| unique      |
-| pw_hash     | TEXT        | not null    |
-| name        | VARCHAR(100)| not null    | 
+| booking_id  | SERIAL PRIMARY KEY| not null|
+| chef_id     | INT         | not null    |
+| user_id     | INT         | not null    | 
+| status      | TEXT        | not null    | 
 | cuisine     | TEXT        | not null    |
-| zipCode     | VARCHAR(5)  | not null    |
-| chef_img_url| INT         | not null    |
-  
+| event_date  | DATE        | not null    |   
+| start_time  | TIME        | not null    |
+| end_time    | TIME        | not null    |
 
 ### ratings
 | Column Name | Datatype    | Constraints          |
 | ----------- | ----------- | -----------          |
+| rating      | NUMERIC NOT NULL| CHECK (rating >=0 AND rating <= 5)|
 | chef_id     | INT         | f_key: ref (chef.id) |
 | user_id     | INT         | f_key: ref (users.id)|
