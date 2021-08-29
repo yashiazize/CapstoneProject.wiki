@@ -13,7 +13,7 @@
 ### bookings
 | Column Name | Datatype    | Constraints |
 | ----------- | ----------- | ----------- |
-| booking_id  | SERIAL PRIMARY KEY| not null|
+| id          | SERIAL PRIMARY KEY| not null|
 | chef_id     | INT REFERENCES users (id)| not null    |
 | user_id     | INT REFERENCES users (id)| not null    | 
 | status      | TEXT        | not null    | 
@@ -26,5 +26,4 @@
 | Column Name | Datatype    | Constraints          |
 | ----------- | ----------- | -----------          |
 | rating      | NUMERIC NOT NULL| CHECK (rating >=0 AND rating <= 5)|
-| chef_id     | INT         | f_key: ref (chef.id) |
-| user_id     | INT         | f_key: ref (users.id)|
+| booking_id  | INT         | f_key: ref (bookings.id) |
