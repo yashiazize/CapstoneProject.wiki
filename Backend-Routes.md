@@ -8,3 +8,7 @@
 | PUT         | Chefs       | UPDATE     |  /chefs/:id|
 | POST        | Ratings     | CREATE     |  /ratings/:chef_id|
 | GET         | Ratings     | INDEX      |  /ratings  |
+| GET         | Bookings    | SHOW       |  /bookings |
+| POST        | Bookings    | CREATE     |  /bookings | 
+
+
