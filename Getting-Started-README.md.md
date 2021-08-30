@@ -1,3 +1,9 @@
+### F/E: deployed with Netlify --> https://chef-finder-app.netlify.app
+### B/E: deployed with Heroku --> https://chef-app-4.herokuapp.com
+### Trello: https://trello.com/b/o6QKLadc/72-team4-capstone
+
+
+
 # Getting Started 
 
 ### Project Structure
